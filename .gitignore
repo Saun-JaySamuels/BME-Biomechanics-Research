@@ -1,0 +1,17 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+*.autosave
+slprj/
+.simcache/
+
+# Data files (not included in repo)
+*.mat
+*.csv
+*.xlsx
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
